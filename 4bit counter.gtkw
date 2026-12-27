@@ -1,0 +1,22 @@
+[*]
+[*] GTKWave Analyzer v3.3.108 (w)1999-2020 BSI
+[*] Sun Dec 27 10:07:28 2026
+[*]
+[dumpfile] "C:\Users\Lenovo\OneDrive\Desktop\counter_4bit.vcd"
+[savefile] "C:\Users\Lenovo\OneDrive\Desktop\4bit counter.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-5.813781 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 288
+[signals_width] 130
+[sst_expanded] 1
+[sst_vpaned_height] 155
+@28
+counter_4bit_tb.clk
+@22
+counter_4bit_tb.count[3:0]
+@28
+counter_4bit_tb.reset
+[pattern_trace] 1
+[pattern_trace] 0
