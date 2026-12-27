@@ -1,0 +1,25 @@
+[*]
+[*] GTKWave Analyzer v3.3.108 (w)1999-2020 BSI
+[*] Sun Dec 27 10:32:28 2026
+[*]
+[dumpfile] "C:\Users\Lenovo\OneDrive\Desktop\logic_gates.vcd"
+[savefile] "C:\Users\Lenovo\OneDrive\Desktop\Logic gates.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-3.753481 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 288
+[signals_width] 90
+[sst_expanded] 1
+[sst_vpaned_height] 155
+@28
+logic_gates_tb.A
+logic_gates_tb.AND_Y
+logic_gates_tb.B
+logic_gates_tb.NAND_Y
+logic_gates_tb.NOR_Y
+logic_gates_tb.NOT_Y
+logic_gates_tb.OR_Y
+logic_gates_tb.XOR_Y
+[pattern_trace] 1
+[pattern_trace] 0
