@@ -53,12 +53,6 @@ When the clock signal changes from LOW to HIGH, the value of D is transferred to
 | 0 | ↑ | 0 |
 | 1 | ↑ | 1 |
 
-## 📸 Application Preview
-
-The application provides an interactive circuit visualization, input controls, a truth table, and generated Verilog code in a single interface.
-
-<!-- Add your project screenshot here -->
-![VLSI Digital Circuit Simulator](screenshots/vlsi-simulator.png)
 
 ##  Technologies Used
 
