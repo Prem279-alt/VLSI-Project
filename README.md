@@ -6,7 +6,7 @@ The simulator allows users to explore different digital components, change input
 
 ##  Live Demo
 
-[Click here to explore the VLSI Digital Circuit Simulator](https://strong-women-trade-vjwf.loca.lt/)
+[Click here to explore the VLSI Digital Circuit Simulator][https://cheerful-pavlova-d1cbea.netlify.app]
 
 ##  Project Overview
 
